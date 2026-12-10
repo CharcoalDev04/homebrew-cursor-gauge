@@ -1,6 +1,6 @@
 cask "cursor-gauge" do
-  version "2.0.6"
-  sha256 "bc067f04c1bb3d8df333fba7c56b09c74b3eac9e843efaeffa8c9c5e666d06ec"
+  version "2.0.7"
+  sha256 "da541fb4a8a42de517d01861815806d3ddf8a52f1c8712ff04c5a7f54cc521be"
 
   url "https://github.com/CharcoalDev04/cursor-gauge/releases/download/v#{version}/CursorGauge-#{version}.zip"
   name "Cursor Gauge"
